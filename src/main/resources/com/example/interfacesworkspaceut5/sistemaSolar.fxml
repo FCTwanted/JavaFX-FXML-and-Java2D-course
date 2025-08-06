@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Slider?>
+<?import javafx.scene.control.ToggleButton?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.text.Font?>
+
+<?import javafx.scene.control.Button?>
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="435.0" prefWidth="700.0" style="-fx-background-color: BLACK;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.interfacesworkspaceut5.UT5_Java2D.AH_T5_SistemaSolar.HelloController">
+   <children>
+      <Circle fx:id="orbitaMercurio" fill="#1f93ff00" layoutX="217.0" layoutY="217.0" radius="41.0" stroke="WHITE" strokeType="INSIDE" />
+      <Circle fx:id="orbitaVenus" fill="#1f93ff00" layoutX="217.0" layoutY="217.0" radius="61.0" stroke="WHITE" strokeType="INSIDE" />
+      <Circle fx:id="orbitaTierra" fill="#1f93ff00" layoutX="217.0" layoutY="217.0" radius="79.0" stroke="WHITE" strokeType="INSIDE" />
+      <Circle fx:id="orbitaMarte" fill="#1f93ff00" layoutX="217.0" layoutY="217.0" radius="99.0" stroke="WHITE" strokeType="INSIDE" />
+      <Circle fx:id="orbitaJupiter" fill="#1f93ff00" layoutX="217.0" layoutY="217.0" radius="119.0" stroke="WHITE" strokeType="INSIDE" />
+      <Circle fx:id="orbitaSaturno" fill="#1f93ff00" layoutX="217.0" layoutY="218.0" radius="146.0" stroke="WHITE" strokeType="INSIDE" />
+      <Circle fx:id="orbitaUrano" fill="#1f93ff00" layoutX="218.0" layoutY="218.0" radius="174.0" stroke="WHITE" strokeType="INSIDE" />
+      <Circle fx:id="orbitaNeptuno" fill="#1f93ff00" layoutX="219.0" layoutY="218.0" radius="199.0" stroke="WHITE" strokeType="INSIDE" />
+      <Circle fx:id="sol" fill="#ffd700" centerX="217.0" centerY="217.0" radius="23.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+      <Circle fx:id="mercurio" fill="#a1a1a1" centerX="176.0" centerY="218.0" radius="3.0" stroke="BLACK" strokeType="INSIDE" />
+      <Circle fx:id="venus" fill="#ff7c7c" centerX="156.0" centerY="217.0" radius="5.0" stroke="BLACK" strokeType="INSIDE" />
+      <Circle fx:id="tierra" fill="#0076ff" centerX="138.0" centerY="217.0" radius="6.0" stroke="BLACK" strokeType="INSIDE" />
+      <Circle fx:id="marte" fill="RED" centerX="118.0" centerY="217.0" radius="4.0" stroke="BLACK" strokeType="INSIDE" />
+      <Circle fx:id="jupiter" fill="#ff9428" centerX="98.0" centerY="217.0" radius="15.0" stroke="BLACK" strokeType="INSIDE" />
+      <Circle fx:id="saturno" fill="#93b861" centerX="71.0" centerY="217.0" radius="12.0" stroke="BLACK" strokeType="INSIDE" />
+      <Circle fx:id="urano" fill="#9ceeff" centerX="44.0" centerY="217.0" radius="7.0" stroke="BLACK" strokeType="INSIDE" />
+      <Circle fx:id="neptuno" fill="#2600ff" centerX="20.0" centerY="217.0" radius="7.0" stroke="BLACK" strokeType="INSIDE" />
+      <Label alignment="CENTER" layoutX="430.0" layoutY="6.0" prefHeight="37.0" prefWidth="259.0" text="LOS PLANETAS" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="24.0" />
+         </font>
+      </Label>
+      <ToggleButton fx:id="btnMercurio" layoutX="426.0" layoutY="47.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="259.0" style="-fx-background-color: linear-gradient(#686868 0%, #232723 25%, #373837 75%, #757575 100%),        linear-gradient(#020b02, #3a3a3a),        linear-gradient(#9d9e9d 0%, #6b6a6b 20%, #343534 80%, #242424 100%),        linear-gradient(#8a8a8a 0%, #6b6a6b 20%, #343534 80%, #262626 100%),        linear-gradient(#777777 0%, #606060 50%, #505250 51%, #2a2b2a 100%);; -fx-text-fill: white;" text="Mercurio">
+         <padding>
+            <Insets left="50.0" />
+         </padding>
+      </ToggleButton>
+      <ToggleButton fx:id="btnVenus" layoutX="426.0" layoutY="72.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="259.0" style="-fx-background-color: linear-gradient(#686868 0%, #232723 25%, #373837 75%, #757575 100%),        linear-gradient(#020b02, #3a3a3a),        linear-gradient(#9d9e9d 0%, #6b6a6b 20%, #343534 80%, #242424 100%),        linear-gradient(#8a8a8a 0%, #6b6a6b 20%, #343534 80%, #262626 100%),        linear-gradient(#777777 0%, #606060 50%, #505250 51%, #2a2b2a 100%);; -fx-text-fill: white;" text="Venus">
+         <padding>
+            <Insets left="50.0" />
+         </padding>
+      </ToggleButton>
+      <ToggleButton fx:id="btnTierra" layoutX="426.0" layoutY="98.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="259.0" style="-fx-background-color: linear-gradient(#686868 0%, #232723 25%, #373837 75%, #757575 100%),        linear-gradient(#020b02, #3a3a3a),        linear-gradient(#9d9e9d 0%, #6b6a6b 20%, #343534 80%, #242424 100%),        linear-gradient(#8a8a8a 0%, #6b6a6b 20%, #343534 80%, #262626 100%),        linear-gradient(#777777 0%, #606060 50%, #505250 51%, #2a2b2a 100%);; -fx-text-fill: white;" text="Tierra">
+         <padding>
+            <Insets left="50.0" />
+         </padding>
+      </ToggleButton>
+      <ToggleButton fx:id="btnMarte" layoutX="426.0" layoutY="123.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="259.0" style="-fx-background-color: linear-gradient(#686868 0%, #232723 25%, #373837 75%, #757575 100%),        linear-gradient(#020b02, #3a3a3a),        linear-gradient(#9d9e9d 0%, #6b6a6b 20%, #343534 80%, #242424 100%),        linear-gradient(#8a8a8a 0%, #6b6a6b 20%, #343534 80%, #262626 100%),        linear-gradient(#777777 0%, #606060 50%, #505250 51%, #2a2b2a 100%);; -fx-text-fill: white;" text="Marte">
+         <padding>
+            <Insets left="50.0" />
+         </padding>
+      </ToggleButton>
+      <ToggleButton fx:id="btnJupiter" layoutX="426.0" layoutY="148.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="259.0" style="-fx-background-color: linear-gradient(#686868 0%, #232723 25%, #373837 75%, #757575 100%),        linear-gradient(#020b02, #3a3a3a),        linear-gradient(#9d9e9d 0%, #6b6a6b 20%, #343534 80%, #242424 100%),        linear-gradient(#8a8a8a 0%, #6b6a6b 20%, #343534 80%, #262626 100%),        linear-gradient(#777777 0%, #606060 50%, #505250 51%, #2a2b2a 100%);; -fx-text-fill: white;" text="Júpiter">
+         <padding>
+            <Insets left="50.0" />
+         </padding>
+      </ToggleButton>
+      <ToggleButton fx:id="btnSaturno" layoutX="426.0" layoutY="173.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="259.0" style="-fx-background-color: linear-gradient(#686868 0%, #232723 25%, #373837 75%, #757575 100%),        linear-gradient(#020b02, #3a3a3a),        linear-gradient(#9d9e9d 0%, #6b6a6b 20%, #343534 80%, #242424 100%),        linear-gradient(#8a8a8a 0%, #6b6a6b 20%, #343534 80%, #262626 100%),        linear-gradient(#777777 0%, #606060 50%, #505250 51%, #2a2b2a 100%);; -fx-text-fill: white;" text="Saturno">
+         <padding>
+            <Insets left="50.0" />
+         </padding>
+      </ToggleButton>
+      <ToggleButton fx:id="btnUrano" layoutX="426.0" layoutY="198.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="259.0" style="-fx-background-color: linear-gradient(#686868 0%, #232723 25%, #373837 75%, #757575 100%),        linear-gradient(#020b02, #3a3a3a),        linear-gradient(#9d9e9d 0%, #6b6a6b 20%, #343534 80%, #242424 100%),        linear-gradient(#8a8a8a 0%, #6b6a6b 20%, #343534 80%, #262626 100%),        linear-gradient(#777777 0%, #606060 50%, #505250 51%, #2a2b2a 100%);; -fx-text-fill: white;" text="Urano">
+         <padding>
+            <Insets left="50.0" />
+         </padding>
+      </ToggleButton>
+      <ToggleButton fx:id="btnNeptuno" layoutX="426.0" layoutY="223.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="259.0" style="-fx-background-color: linear-gradient(#686868 0%, #232723 25%, #373837 75%, #757575 100%),        linear-gradient(#020b02, #3a3a3a),        linear-gradient(#9d9e9d 0%, #6b6a6b 20%, #343534 80%, #242424 100%),        linear-gradient(#8a8a8a 0%, #6b6a6b 20%, #343534 80%, #262626 100%),        linear-gradient(#777777 0%, #606060 50%, #505250 51%, #2a2b2a 100%);; -fx-text-fill: white;" text="Neptuno">
+         <padding>
+            <Insets left="50.0" />
+         </padding>
+      </ToggleButton>
+      <Slider fx:id="slider" layoutX="431.0" layoutY="403.0" prefHeight="14.0" prefWidth="205.0" min="0" max="360" />
+      <ToggleButton fx:id="btnAuto" layoutX="643.0" layoutY="398.0" mnemonicParsing="false" style="-fx-background-color: linear-gradient(#686868 0%, #232723 25%, #373837 75%, #757575 100%),        linear-gradient(#020b02, #3a3a3a),        linear-gradient(#9d9e9d 0%, #6b6a6b 20%, #343534 80%, #242424 100%),        linear-gradient(#8a8a8a 0%, #6b6a6b 20%, #343534 80%, #262626 100%),        linear-gradient(#777777 0%, #606060 50%, #505250 51%, #2a2b2a 100%); -fx-text-fill: white;" text="Auto" />
+      <Label alignment="CENTER_RIGHT" layoutX="439.0" layoutY="258.0" prefHeight="20.0" prefWidth="122.0" text="Masa" textFill="WHITE">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER_RIGHT" layoutX="439.0" layoutY="278.0" prefHeight="20.0" prefWidth="122.0" text="Radio" textFill="WHITE">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER_RIGHT" layoutX="439.0" layoutY="298.0" prefHeight="20.0" prefWidth="122.0" text="Radio orbital" textFill="WHITE">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER_RIGHT" layoutX="439.0" layoutY="318.0" prefHeight="20.0" prefWidth="122.0" text="Periodo orbital" textFill="WHITE">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER_RIGHT" layoutX="426.0" layoutY="338.0" prefHeight="20.0" prefWidth="133.0" text="Periodo de rotación" textFill="WHITE">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER_RIGHT" layoutX="426.0" layoutY="358.0" prefHeight="20.0" prefWidth="133.0" text="Número de satélites" textFill="WHITE">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="txtMasa" layoutX="569.0" layoutY="258.0" prefHeight="20.0" prefWidth="122.0" textFill="WHITE">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="txtRadio" layoutX="569.0" layoutY="278.0" prefHeight="20.0" prefWidth="122.0" textFill="WHITE">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="txtRadioOrbital" layoutX="569.0" layoutY="298.0" prefHeight="20.0" prefWidth="122.0" textFill="WHITE">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="txtPeriodoOrbital" layoutX="569.0" layoutY="318.0" prefHeight="20.0" prefWidth="122.0" textFill="WHITE">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="txtPeriodoRotacion" layoutX="569.0" layoutY="338.0" prefHeight="20.0" prefWidth="133.0" textFill="WHITE">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="txtSatelites" layoutX="569.0" layoutY="358.0" prefHeight="20.0" prefWidth="133.0" textFill="WHITE">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Circle fx:id="mercurio1" fill="#a1a1a1" layoutX="523.0" layoutY="60.0" radius="3.0" stroke="BLACK" strokeType="INSIDE" />
+      <Circle fx:id="venus1" fill="#ff7c7c" layoutX="523.0" layoutY="85.0" radius="4.0" stroke="BLACK" strokeType="INSIDE" />
+      <Circle fx:id="tierra1" fill="#0076ff" layoutX="523.0" layoutY="111.0" radius="5.0" stroke="BLACK" strokeType="INSIDE" />
+      <Circle fx:id="marte1" fill="RED" layoutX="523.0" layoutY="138.0" radius="4.0" stroke="BLACK" strokeType="INSIDE" />
+      <Circle fx:id="jupiter1" fill="#ff9428" layoutX="523.0" layoutY="161.0" radius="11.0" stroke="BLACK" strokeType="INSIDE" />
+      <Circle fx:id="saturno1" fill="#93b861" layoutX="523.0" layoutY="186.0" radius="9.0" stroke="BLACK" strokeType="INSIDE" />
+      <Circle fx:id="urano1" fill="#9ceeff" layoutX="523.0" layoutY="210.0" radius="7.0" stroke="BLACK" strokeType="INSIDE" />
+      <Circle fx:id="neptuno1" fill="#2600ff" layoutX="523.0" layoutY="236.0" radius="7.0" stroke="BLACK" strokeType="INSIDE" />
+   </children>
+</Pane>

@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="521.0" prefWidth="696.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.interfacesworkspaceut5.UT4_FXML.AF_Instalador.HelloController">
+   <children>
+      <HBox prefHeight="59.0" prefWidth="696.0" style="-fx-border-color: black; -fx-border-width: 0 0 1 0;">
+         <children>
+            <ImageView fitHeight="85.0" fitWidth="237.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../imgs/imagenInstalador2.png" />
+               </image>
+            </ImageView>
+            <VBox prefHeight="450.0" prefWidth="469.0" style="-fx-background-color: white;">
+               <children>
+                  <Label prefHeight="26.0" prefWidth="387.0" text="Acuerdo de Licencia">
+                     <font>
+                        <Font name="Arial Bold" size="14.0" />
+                     </font>
+                     <VBox.margin>
+                        <Insets top="5.0" />
+                     </VBox.margin>
+                  </Label>
+                  <Label prefHeight="0.0" prefWidth="374.0" text="Por favor revise los términos de la licencia antes de instalar">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                     <VBox.margin>
+                        <Insets left="10.0" top="5.0" />
+                     </VBox.margin>
+                  </Label>
+                  <Label prefHeight="0.0" prefWidth="374.0" text="Bandicam.">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                     <VBox.margin>
+                        <Insets left="10.0" />
+                     </VBox.margin>
+                  </Label>
+               </children>
+               <opaqueInsets>
+                  <Insets />
+               </opaqueInsets>
+               <padding>
+                  <Insets left="10.0" />
+               </padding>
+            </VBox>
+         </children>
+      </HBox>
+      <Label prefHeight="17.0" prefWidth="533.0" text="Presione Avanzar Página para ver el resto del acuerdo.">
+         <font>
+            <Font name="Arial" size="14.0" />
+         </font>
+         <VBox.margin>
+            <Insets bottom="20.0" left="30.0" top="20.0" />
+         </VBox.margin>
+      </Label>
+      <TextArea editable="false" prefHeight="223.0" prefWidth="636.0" text="&#9;&#9;&#9;End User License Agreement and Terms of Service&#10;&#10;By installing or using the Bandicam Company (the &quot;Company&quot;) products,&#10;Bandicam/Bandicut 2025 (the &quot;Software&quot;), you indicate your agreement to the&#10;terms of this End User License Agreement (the &quot;Agreement&quot;). If you do not&#10;agree to the terms herein, you are not authorized to copy or use the Software.&#10;The Software - all images, photographs, icons and text incorporated in the&#10;Software - is owned by the Company or its suppliers and is protected by&#10;United States copyright laws and international treaty provisions. Except to the&#10;extent expressly licensed herein, all rights are reserved to the Company and its&#10;suppliers. You may not reverse engineer, decompile or disassemble the&#10;Software.&#10;&#10;ATTENTION: USE OF THE SOFTWARE IS SUBJECT TO THE TERMS SET FORTH&#10;BELOW. USING THE SOFTWARE INDICATES YOUR ACCEPTANCE OF THESE&#10;TERMS. IF YOU DO NOT ACCEPT THESE TERMS YOU ARE NOT AUTHORIZED&#10;TO USE THIS SOFTWARE.&#10;&#10;&#10;1. LICENSE GRANT&#10;1) The Company grants you a non-exclusive, royalty-free license to use the&#10;executable version of the Software, where &quot;use&quot; in this Agreement means&#10;storing, loading, installing or executing the Software. You may not modify the&#10;Software or disable any licensing or control features of the Software. You&#10;agree that you may not copy the written materials accompanying the&#10;Software. You may copy the software for archival purposes so long as the&#10;copy is unmodified from the original distribution and the copy retains all of&#10;the original Software’s proprietary notices. You may not rent or lease your&#10;rights to the Software or documentation.&#10;&#10;2) The Company grants you permission to test the main features of this&#10;Software. You can freely install this Software at home, office, school, or&#10;any other place to test the functions of this Software before purchasing.&#10;If the Software is not registered, a watermark will be added to the video.&#10;The Company only grants registered users permission to use all features&#10;and rights of this Software provided by the Company.&#10;&#10;3) If the Software license you have is a single-user license (1-PC), you are&#10;not permitted to install the Software on multiple computers. If the Software&#10;license you have is a multi-user license (2-PC, 5-PC, 10-PC and the like), you&#10;are not permitted to exceed the number of licenses you purchased.&#10;&#10;2. OWNERSHIP&#10;All right, title and interest in and to the Software is owned and copyrighted&#10;by the Company or its third party suppliers. Your license confers neither title&#10;to nor ownership of the Software and is not a sale of any rights in the Company.&#10;Company third party suppliers may protect their rights in the event of any&#10;violation of this License Agreement as if such suppliers were parties to this&#10;License Agreement. No license is given to you under any patent or patent&#10;application of the Company.&#10;&#10;3. COPIES AND ADAPTATIONS&#10;Other than as provided in the License Grant section of this agreement, you may&#10;only make copies or adaptations of the Software for archival purposes or when&#10;copying or adaptation is an essential step in the authorized use of the Software.&#10;You must reproduce all copyright notices in the original Software on all copies&#10;or adaptations.&#10;&#10;4. NO DISASSEMBLY, RECOMPILATION OR DECRYPTION&#10;You may not disassemble or decompile or decrypt the Software unless the&#10;Company's prior written consent is obtained. In some jurisdictions, Company&#10;consent may not be required for limited disassembly or decompilation. Upon&#10;request, you will provide the Company with reasonably detailed information&#10;regarding any disassembly or decompilation.&#10;&#10;5. NO WARRANTIES&#10;TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE COMPANY&#10;EXPRESSLY DISCLAIMS ANY WARRANTY FOR THE SOFTWARE. THE SOFTWARE&#10;AND ANY RELATED DOCUMENTATION IS PROVIDED “AS IS” WITHOUT&#10;WARRANTY OF ANY KIND, EITHER EXPRESSED OR IMPLIED, INCLUDING&#10;WITHOUT LIMITATION, THE IMPLIED WARRANTIES OF MERCHANTABILITY,&#10;FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF THIRD&#10;PARTY PROPRIETARY RIGHTS. THE ENTIRE RISK ARISING OUT OF USE OR&#10;PERFORMANCE OF THE SOFTWARE REMAINS WITH YOU.&#10;&#10;6. NO LIABILITY FOR DAMAGES&#10;TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, NEITHER THE&#10;COMPANY NOR ITS SUPPLIERS SHALL BE LIABLE FOR ANY INCIDENTAL,&#10;SPECIAL OR CONSEQUENTIAL DAMAGES WHATSOEVER (INCLUDING&#10;WITHOUT LIMITATION, DAMAGES FOR LOSS OF BUSINESS PROFIT,&#10;BUSINESS INTERRUPTION, LOSS OF BUSINESS INFORMATION, OR&#10;ANY OTHER PECUNIARY LOSS) ARISING OUT OF OR RELATING TO&#10;THE USE OR INABILITY TO USE THIS SOFTWARE, EVEN IF THE COMPANY&#10;HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. BECAUSE&#10;SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OR LIMITATION&#10;OF LIABILITY FOR CONSEQUENTIAL OR INCIDENTAL DAMAGES, THE&#10;ABOVE LIMITATION MAY NOT APPLY TO YOU. FURTHERMORE, THE&#10;COMPANY’S LIABILITY FOR DIRECT DAMAGES SHALL NOT EXCEED THE&#10;LICENSE FEE, IF ANY, PAID BY YOU DIRECTLY TO THE COMPANY FOR USE&#10;OF THE PRODUCT OR ANY LICENSE FEE RECEIVED BY THE COMPANY FOR&#10;THE USE OF THE PRODUCT IF PURCHASED THROUGH AN AUTHORIZED&#10;THIRD PARTY.&#10;&#10;7. CUSTOMER REMEDIES&#10;YOUR EXCLUSIVE REMEDY SHALL BE, AT THE COMPANY'S DISCRETION,&#10;REPAIR OR REPLACEMENT OF THE SOFTWARE OR REFUND OF PART OR&#10;ALL OF THE LICENSE FEE, IF ANY, PAID BY YOU FOR THE SOFTWARE.&#10;&#10;8. PURCHASE AND REFUND&#10;Before you purchase our product, you need to check for any problems by&#10;using the free trial of the Software. An internet connection is required&#10;when you register the license. Once you purchase the Software, the serial&#10;number will be sent to your email address. If the serial number is not&#10;registered, a refund can be made within 14 days as long as the serial&#10;number has not been used. If the serial number is registered, a refund&#10;will be impossible, considering the characteristics of the software.&#10;Once you have registered the serial number, you cannot sell, resell,&#10;rent or yield the Software, and you cannot change the registered&#10;email address or serial number.&#10;&#10;9. LICENSE POLICY&#10;9.1 The software provides &quot;Personal&quot; and &quot;Business&quot; licenses according&#10;to the subject and purpose of use.&#10;- Personal license: This license is for individuals who want to use the&#10;software for non-commercial purposes. You must purchase a business&#10;license to use the software for commercial purposes.&#10;- Business license: This license is for users who want to use Bandicam&#10;for commercial or business purposes. It can be used by a business or&#10;other commercial entity, government entity, non-profit organization,&#10;or educational institution.&#10;&#10;9.2 The software provides &quot;Annual&quot; and &quot;Lifetime&quot; licenses according&#10;to the period of use.&#10;- Annual License: This license can be used for the contracted period.&#10;Technical support and version updates are guaranteed for the&#10;duration of the license contract.&#10;- Lifetime License: This license can be used indefinitely, with&#10;guaranteed technical support for one year from the date of purchase.&#10;Version updates are guaranteed within the same Software title, such&#10;as Bandicam/Bandicut 2025.&#10;&#10;9.3 The software follows the policy of '1 PC - 1 license.’ One software&#10;license is allowed to be used for only one PC. Accordingly, registering&#10;the software on 2 or more computers with one license would go&#10;against the license contract. You must purchase your license according&#10;to the number of PCs you want to register.&#10;&#10;9.4 If you uninstall the registered Software, you can reuse or transfer&#10;the license to another computer. If you format your computer or your&#10;computer is broken, you can reuse or transfer the license to another&#10;computer.&#10;&#10;9.5 If the license agreement is violated (license sharing, registration&#10;exceeding the number of licenses, etc.), the user's license could be&#10;revoked without a refund.&#10;&#10;10. AUTOMATIC COMMUNICATIONS&#10;The Software automatically communicates with the Software servers&#10;on the Internet. Automatic communication functions are used for the&#10;software version check, license check, license registration and license&#10;management. We may work with analytics companies, such as Google&#10;Analytics, to help us understand how the Software is being used. You&#10;can stop all collection of information by the Software by uninstalling&#10;the Software.&#10;&#10;11. VIDEO UPLOAD&#10;The Software uses YouTube, Google Drive, Vimeo, and other platform&#10;APIs to provide video uploading features. If you use video uploading&#10;features, you declare that you act in compliance with their terms of&#10;use. For example, if you upload videos to YouTube, you must comply&#10;with YouTube's terms of service (https://www.youtube.com/t/terms)&#10;and Google's privacy policy (https://www.google.com/policies/privacy).&#10;&#10;12. PRIVACY POLICY&#10;You grant the Company the right to store your contact details and other&#10;related information in order for the Company to contact you from time&#10;to time to provide you with information concerning the software. Your&#10;contact details and other related information will not be used for any&#10;other purposes nor sold to any third party.&#10;&#10;13. TERMINATION&#10;This Agreement shall continue for the duration of Company copyrigh&#10;in the Software, unless earlier terminated as provided herein. The&#10;Company may terminate your license immediately without notice for&#10;your failure to comply with any of the terms set forth in this Agreement.&#10;Upon termination, you must immediately destroy the Software, along&#10;with all copies, adaptations and merged portions thereof in any form.&#10;Obligations to pay accrued charges or fees shall survive the termination&#10;of this Agreement.&#10;&#10;14. EXPORT REQUIREMENTS&#10;You may not export or re-export the Software or any copy or adaptation&#10;in violation of any applicable laws or regulations.&#10;&#10;15. U.S. GOVERNMENT RESTRICTED RIGHTS&#10;The Software and any accompanying documentation have been&#10;developed entirely at a private expense. They are delivered and licensed&#10;as “commercial computer software.” If this Software is acquired under&#10;the terms of a DOD or civilian agency contract, use, reproduction or&#10;disclosure of the Software by the Government is subject to the restrictions&#10;set forth in this License Agreement in accordance with 48 C.F.R. 227.7202&#10;or 48 C.F.R. 12.212, respectively.&#10;&#10;16. NEGATION OF PARTNERSHIP&#10;The Company shall not become or be deemed a partner or joint venturer&#10;with you by reason of the provisions of this license.&#10;&#10;17. GOVERNING LAW AND FORUM&#10;Irrespective of the place of execution or performance, this License&#10;Agreement shall be governed and construed in accordance with the&#10;laws of the Republic of Korea applicable to agreements. Any litigation&#10;to enforce or interpret the provisions of this License Agreement or the&#10;parties’ rights or obligations arising out of this License Agreement or&#10;the performance hereunder shall be maintained only in the courts in the&#10;City of Seoul, Korea, and the parties expressly consent to personal&#10;jurisdiction in such courts. In the event that you breach this Agreement&#10;or indicate your intention to breach this Agreement in any manner that&#10;violates or may violate the Company’s intellectual property rights or may&#10;cause continuing or irreparable harm to the Company, the Company may&#10;seek injunctive relief in any court of competent jurisdiction. The United&#10;Nations Convention on Contracts for the International Sale of Goods is&#10;specifically disclaimed.&#10;&#10;18. ENTIRE AGREEMENT&#10;Unless otherwise expressly agreed in writing, this License Agreement&#10;constitutes the sole and exclusive agreement between you and the&#10;Company with regard to the Software, and supersedes all prior&#10;agreements, whether oral or written, and other communications&#10;between the parties relating to the subject matter set forth herein.&#10;If you have any questions regarding this License Agreement or if&#10;you wish to request any information from the Company, please&#10;contact the firm at info@bandicam.com.&#10;&#10;Copyright © 2008-2025 Bandicam.com, All rights reserved." wrapText="true">
+         <VBox.margin>
+            <Insets left="30.0" right="30.0" />
+         </VBox.margin>
+         <font>
+            <Font size="17.0" />
+         </font>
+      </TextArea>
+      <Label prefHeight="16.0" prefWidth="635.0" text="Si acepta todos los términos del acuerdo, seleccione Acepto para continuar. Debe aceptar el acuerdo">
+         <font>
+            <Font name="Arial" size="14.0" />
+         </font>
+         <VBox.margin>
+            <Insets left="30.0" top="20.0" />
+         </VBox.margin>
+      </Label>
+      <Label prefHeight="17.0" prefWidth="533.0" text="para instalar Bandicam.">
+         <font>
+            <Font name="Arial" size="14.0" />
+         </font>
+         <VBox.margin>
+            <Insets bottom="30.0" left="30.0" />
+         </VBox.margin>
+      </Label>
+      <HBox alignment="CENTER" prefHeight="10.0" prefWidth="696.0">
+         <children>
+            <Label disable="true" text="Bandicam">
+               <HBox.margin>
+                  <Insets right="5.0" />
+               </HBox.margin>
+               <font>
+                  <Font name="Arial" size="14.0" />
+               </font>
+            </Label>
+            <Separator prefWidth="600.0">
+               <HBox.margin>
+                  <Insets top="5.0" />
+               </HBox.margin>
+            </Separator>
+         </children>
+      </HBox>
+      <HBox alignment="CENTER_RIGHT" prefHeight="51.0" prefWidth="696.0">
+         <children>
+            <Button fx:id="btnOK1" mnemonicParsing="false" onAction="#atras3" prefHeight="32.0" prefWidth="114.0" text="&lt; Atrás">
+               <font>
+                  <Font name="Arial" size="14.0" />
+               </font>
+            </Button>
+            <Button fx:id="btnOK" mnemonicParsing="false" onAction="#siguiente3" prefHeight="32.0" prefWidth="114.0" text="Acepto">
+               <HBox.margin>
+                  <Insets right="20.0" />
+               </HBox.margin>
+               <font>
+                  <Font name="Arial" size="14.0" />
+               </font>
+            </Button>
+            <Button fx:id="btnCancel" mnemonicParsing="false" onAction="#cancelar" prefHeight="32.0" prefWidth="105.0" text="Cancelar">
+               <HBox.margin>
+                  <Insets right="20.0" />
+               </HBox.margin>
+               <font>
+                  <Font name="Arial" size="14.0" />
+               </font>
+            </Button>
+         </children>
+      </HBox>
+   </children>
+</VBox>

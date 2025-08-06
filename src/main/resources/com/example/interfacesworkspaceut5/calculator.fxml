@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Arc?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="550.0" prefWidth="400.0" style="-fx-background-color: black; -fx-background-radius: 30;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.interfacesworkspaceut5.UT4_FXML.AC_Calculator.HelloController">
+   <children>
+      <VBox layoutX="12.0" layoutY="41.0" prefHeight="91.0" prefWidth="378.0" style="-fx-background-radius: 25 25 7 7; -fx-background-color: white;">
+         <children>
+            <TextField fx:id="txtResults2" alignment="BOTTOM_RIGHT" editable="false" prefHeight="30.0" prefWidth="378.0" style="-fx-background-radius: 25 25 7 7; -fx-background-color: ff000000;">
+               <font>
+                  <Font name="Cambria" size="24.0" />
+               </font>
+            </TextField>
+            <TextField fx:id="txtResults1" alignment="BOTTOM_RIGHT" editable="false" prefHeight="32.0" prefWidth="374.0" promptText="0" style="-fx-background-radius: 25 25 7 7; -fx-background-color: #ff000000;">
+               <font>
+                  <Font name="Cambria" size="24.0" />
+               </font>
+            </TextField>
+         </children>
+      </VBox>
+      <HBox alignment="CENTER" layoutY="136.0" prefHeight="100.0" prefWidth="400.0">
+         <children>
+            <Button fx:id="btn7" mnemonicParsing="false" onAction="#pressNum" prefHeight="91.0" prefWidth="91.0" style="-fx-background-radius: 7;" text="7">
+               <opaqueInsets>
+                  <Insets />
+               </opaqueInsets>
+               <HBox.margin>
+                  <Insets right="5.0" />
+               </HBox.margin>
+               <font>
+                  <Font name="Cambria" size="36.0" />
+               </font>
+            </Button>
+            <Button fx:id="btn8" mnemonicParsing="false" onAction="#pressNum" prefHeight="91.0" prefWidth="91.0" style="-fx-background-radius: 7;" text="8">
+               <HBox.margin>
+                  <Insets right="5.0" />
+               </HBox.margin>
+               <font>
+                  <Font name="Cambria" size="36.0" />
+               </font>
+            </Button>
+            <Button fx:id="btn9" mnemonicParsing="false" onAction="#pressNum" prefHeight="91.0" prefWidth="91.0" style="-fx-background-radius: 7;" text="9">
+               <HBox.margin>
+                  <Insets right="5.0" />
+               </HBox.margin>
+               <font>
+                  <Font name="Cambria" size="36.0" />
+               </font>
+            </Button>
+            <Button fx:id="btnSumar" mnemonicParsing="false" onAction="#pressOperador" prefHeight="91.0" prefWidth="91.0" style="-fx-background-radius: 7; -fx-background-color: orange;" text="+" textFill="WHITE">
+               <font>
+                  <Font name="Cambria" size="36.0" />
+               </font>
+            </Button>
+         </children>
+      </HBox>
+      <HBox alignment="CENTER" layoutY="236.0" prefHeight="100.0" prefWidth="400.0">
+         <children>
+            <Button fx:id="btn4" mnemonicParsing="false" onAction="#pressNum" prefHeight="91.0" prefWidth="91.0" style="-fx-background-radius: 7;" text="4">
+               <opaqueInsets>
+                  <Insets />
+               </opaqueInsets>
+               <HBox.margin>
+                  <Insets right="5.0" />
+               </HBox.margin>
+               <font>
+                  <Font name="Cambria" size="36.0" />
+               </font>
+            </Button>
+            <Button fx:id="btn5" mnemonicParsing="false" onAction="#pressNum" prefHeight="91.0" prefWidth="91.0" style="-fx-background-radius: 7;" text="5">
+               <HBox.margin>
+                  <Insets right="5.0" />
+               </HBox.margin>
+               <font>
+                  <Font name="Cambria" size="36.0" />
+               </font>
+            </Button>
+            <Button fx:id="btn6" mnemonicParsing="false" onAction="#pressNum" prefHeight="91.0" prefWidth="91.0" style="-fx-background-radius: 7;" text="6">
+               <HBox.margin>
+                  <Insets right="5.0" />
+               </HBox.margin>
+               <font>
+                  <Font name="Cambria" size="36.0" />
+               </font>
+            </Button>
+            <Button fx:id="btnRestar" mnemonicParsing="false" onAction="#pressOperador" prefHeight="91.0" prefWidth="91.0" style="-fx-background-radius: 7; -fx-background-color: orange;" text="-" textFill="WHITE">
+               <font>
+                  <Font name="Cambria" size="36.0" />
+               </font>
+            </Button>
+         </children>
+      </HBox>
+      <HBox alignment="CENTER" layoutY="336.0" prefHeight="100.0" prefWidth="400.0">
+         <children>
+            <Button fx:id="btn1" mnemonicParsing="false" onAction="#pressNum" prefHeight="91.0" prefWidth="91.0" style="-fx-background-radius: 7;" text="1">
+               <opaqueInsets>
+                  <Insets />
+               </opaqueInsets>
+               <HBox.margin>
+                  <Insets right="5.0" />
+               </HBox.margin>
+               <font>
+                  <Font name="Cambria" size="36.0" />
+               </font>
+            </Button>
+            <Button fx:id="btn2" mnemonicParsing="false" onAction="#pressNum" prefHeight="91.0" prefWidth="91.0" style="-fx-background-radius: 7;" text="2">
+               <HBox.margin>
+                  <Insets right="5.0" />
+               </HBox.margin>
+               <font>
+                  <Font name="Cambria" size="36.0" />
+               </font>
+            </Button>
+            <Button fx:id="btn3" mnemonicParsing="false" onAction="#pressNum" prefHeight="91.0" prefWidth="91.0" style="-fx-background-radius: 7;" text="3">
+               <HBox.margin>
+                  <Insets right="5.0" />
+               </HBox.margin>
+               <font>
+                  <Font name="Cambria" size="36.0" />
+               </font>
+            </Button>
+            <Button fx:id="btnMulti" mnemonicParsing="false" onAction="#pressOperador" prefHeight="91.0" prefWidth="91.0" style="-fx-background-radius: 7; -fx-background-color: orange;" text="x" textFill="WHITE">
+               <font>
+                  <Font name="Cambria" size="36.0" />
+               </font>
+            </Button>
+         </children>
+      </HBox>
+      <HBox alignment="CENTER" layoutY="436.0" prefHeight="100.0" prefWidth="400.0">
+         <children>
+            <Button fx:id="btnCero" mnemonicParsing="false" onAction="#pressCero" prefHeight="91.0" prefWidth="91.0" style="-fx-background-radius: 7 7 7 25; -fx-background-color: #d00d0d;" text="C" textFill="WHITE">
+               <opaqueInsets>
+                  <Insets />
+               </opaqueInsets>
+               <HBox.margin>
+                  <Insets right="5.0" />
+               </HBox.margin>
+               <font>
+                  <Font name="Cambria" size="36.0" />
+               </font>
+            </Button>
+            <Button fx:id="btn0" mnemonicParsing="false" onAction="#pressNum" prefHeight="91.0" prefWidth="91.0" style="-fx-background-radius: 7;" text="0">
+               <HBox.margin>
+                  <Insets right="5.0" />
+               </HBox.margin>
+               <font>
+                  <Font name="Cambria" size="36.0" />
+               </font>
+            </Button>
+            <Button fx:id="btnIgual" mnemonicParsing="false" onAction="#pressEquals" prefHeight="91.0" prefWidth="91.0" style="-fx-background-radius: 7; -fx-background-color: green;" text="=" textFill="WHITE">
+               <HBox.margin>
+                  <Insets right="5.0" />
+               </HBox.margin>
+               <font>
+                  <Font name="Cambria" size="36.0" />
+               </font>
+            </Button>
+            <Button fx:id="btnDivi" mnemonicParsing="false" onAction="#pressOperador" prefHeight="91.0" prefWidth="91.0" style="-fx-background-radius: 7 7 25 7; -fx-background-color: orange;" text="/" textFill="WHITE">
+               <font>
+                  <Font name="Cambria" size="36.0" />
+               </font>
+            </Button>
+         </children>
+      </HBox>
+      <Arc fill="#d00d0d" layoutX="375.0" layoutY="25.0" length="360.0" onMouseClicked="#btnCerrar" radiusX="11.0" radiusY="11.0" startAngle="45.0" stroke="BLACK" strokeType="INSIDE" />
+   </children>
+</AnchorPane>
